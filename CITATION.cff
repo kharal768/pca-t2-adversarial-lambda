@@ -4,6 +4,8 @@ title: "Code and data for: An Alignment-Based Analytical Model for Adversarial P
 type: software
 version: 1.0.0
 license: MIT
+doi: 10.5281/zenodo.25074858
+repository-code: "https://github.com/kharal768/pca-t2-adversarial-lambda"
 authors:
   - family-names: Imran
     given-names: Muhammad
