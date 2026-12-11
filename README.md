@@ -1,5 +1,7 @@
 # Alignment-based analysis of adversarial performance degradation in PCA-projected T² charts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074858.svg)](https://doi.org/10.5281/zenodo.25074858)
+
 Code to reproduce every table, figure and reported number of the paper
 
 > **An Alignment-Based Analytical Model for Adversarial Performance Degradation in PCA-Projected Multivariate Control Charts**
@@ -137,7 +139,9 @@ Each script's docstring states its inputs, outputs and the paper content it prod
 
 ## Citation
 
-If you use this code, please cite the paper.
+If you use this code, please cite the paper and the software archive:
+
+Imran, M., He, Z., Zaidi, F. S., Anwar, S. M., & Hu, X. (2026). *Code and data for: An Alignment-Based Analytical Model for Adversarial Performance Degradation in PCA-Projected Multivariate Control Charts* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25074858
 
 ## Licence
 
