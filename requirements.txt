@@ -1,0 +1,8 @@
+# Versions used to produce the results in the paper (Python 3.13).
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.0.5
+matplotlib==3.11.2
+shap==0.54.1
+pytest==9.1.1

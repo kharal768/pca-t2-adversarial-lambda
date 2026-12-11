@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software archive."
+title: "Code and data for: An Alignment-Based Analytical Model for Adversarial Performance Degradation in PCA-Projected Multivariate Control Charts"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Imran
+    given-names: Muhammad
+    affiliation: "College of Economics and Management, Tianjin University"
+    orcid: "https://orcid.org/0000-0003-0592-4635"
+  - family-names: He
+    given-names: Zhen
+    affiliation: "College of Economics and Management, Tianjin University"
+    orcid: "https://orcid.org/0000-0003-4149-1830"
+  - family-names: Zaidi
+    given-names: Fatima Sehar
+    affiliation: "College of Economics and Management, Tianjin University"
+    orcid: "https://orcid.org/0000-0003-0265-4051"
+  - family-names: Anwar
+    given-names: Syed Masroor
+    affiliation: "College of Economics and Management, Tianjin University"
+    orcid: "https://orcid.org/0000-0001-7184-9579"
+  - family-names: Hu
+    given-names: XueLong
+    affiliation: "School of Management, Nanjing University of Posts and Telecommunications"
+    orcid: "https://orcid.org/0000-0002-5556-2612"
+keywords:
+  - statistical process control
+  - Hotelling T2 control chart
+  - principal component analysis
+  - average run length
+  - adversarial perturbation
+  - measurement data integrity
